@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الخدمات - فندق الكلاب الملكي</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h2>🐕 فندق الكلاب الملكي</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">الرئيسية</a></li>
+                    <li><a href="grooming.html" class="nav-link">التنظيف والعناية</a></li>
+                    <li><a href="food.html" class="nav-link">الطعام والتغذية</a></li>
+                    <li><a href="activities.html" class="nav-link">الأنشطة</a></li>
+                    <li><a href="contact.html" class="nav-link">تواصل معنا</a></li>
+                    <li><a href="care-guide.html" class="nav-link">دليل العناية</a></li>
+                    <li><a href="gallery.html" class="nav-link">معرض الصور</a></li>
+                    <li><a href="services.html" class="nav-link active">الخدمات</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>خدماتنا</h1>
+                <p>اختر الخدمات التي تناسب احتياجات كلبك المفضل</p>
+            </div>
+        </section>
+
+        <section class="services-selection">
+            <div class="container">
+                <form id="services-form" class="services-form">
+                    <div class="services-grid">
+                        <div class="service-category">
+                            <h2>🏨 خدمات الإقامة</h2>
+                            <div class="service-items">
+                                <div class="service-item">
+                                    <input type="checkbox" id="standard-room" name="services" value="standard-room" class="service-checkbox">
+                                    <label for="standard-room" class="service-label">
+                                        <div class="service-icon">🏠</div>
+                                        <div class="service-info">
+                                            <h3>غرفة قياسية</h3>
+                                            <p>غرفة مريحة مع سرير ناعم وتهوية جيدة</p>
+                                            <span class="service-price">150 ريال/ليلة</span>
+                                        </div>
+                                    </label>
+                                </div>
+
+                                <div class="service-item">
+                                    <input type="checkbox" id="deluxe-room" name="services" value="deluxe-room" class="service-checkbox">
+                                    <label for="deluxe-room" class="service-label">
+                                        <div class="service-icon">🏢</div>
+                                        <div class="service-info">
+                                            <h3>غرفة فاخرة</h3>
+                                            <p>غرفة واسعة مع تكييف وتلفزيون ومنطقة لعب</p>
+                                            <span class="service-price">250 ريال/ليلة</span>
+                                        </div>
+                                    </label>
+                                </div>
+
+                                <div class="service-item">
+                                    <input type="checkbox" id="vip-suite" name="services" value="vip-suite" class="service-checkbox">
+                                    <label for="vip-suite" class="service-label">
+                                        <div class="service-icon">🏰</div>
+                                        <div class="service-info">
+                                            <h3>جناح VIP</h3>
+                                            <p>جناح فاخر مع خدمة خاصة ومنطقة لعب خاصة</p>
+                                            <span class="service-price">400 ريال/ليلة</span>
+                                        </div>
+                                    </label>
+                                </div>
+
+                                <div class="service-item">
+                                    <input type="checkbox" id="day-care" name="services" value="day-care" class="service-checkbox">
+                                    <label for="day-care" class="service-label">
+                                        <div class="service-icon">☀️</div>
+                                        <div class="service-info">
+                                            <h3>رعاية نهارية</h3>
+                                            <p>رعاية كاملة خلال ساعات النهار مع أنشطة ووجبات</p>
+                                            <span class="service-price">80 ريال/يوم</span>
+                                        </div>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="service-category">
+                            <h2>🧼 خدمات العناية والتنظيف</h2>
+                            <div class="service-items">
+                                <div class="service-item">
+                                    <input type="checkbox" id="basic-bath" name="services" value="basic-bath" class="service-checkbox">
+                                    <label for="basic-bath" class="service-label">
+                                        <div class="service-icon">🚿</div>
+                                        <div class="service-info">
+                                            <h3>استحمام أساسي</h3>
+                                            <p>استحمام بالشامبو وتجفيف وتصفيف بسيط</p>
+                                            <span class="service-price">60 ريال</span>
+                                        </div>
+                                    </label>
+                                </div>
+
+                                <div class="service-item">
+                                    <input type="checkbox" id="full-grooming" name="services" value="full-grooming" class="service-checkbox">
+                                    <label for="full-grooming" class="service-label">
+                                        <div class="service-icon">✨</div>
+                                        <div class="service-info">
+                                            <h3>تجميل كامل</h3>
+                                            <p>استحمام وتصفيف وتقليم أظافر وتنظيف أذنين</p>
+                                            <span class="service-price">120 ريال</span>
+                                        </div>
+                                    </label>
+                                </div>
+
+                                <div class="service-item">
+                                    <input type="checkbox" id="teeth-cleaning" name="services" value="teeth-cleaning" class="service-checkbox">
+                                    <label for="teeth-cleaning" class="service-label">
+                                        <div class="service-icon">🦷</div>
+                                        <div class="service-info">
+                                            <h3>تنظيف الأسنان</h3>
+                                            <p>تنظيف أسنان احترافي لإزالة الترسبات والبلاك</p>
+                                            <span class="service-price">80 ريال</span>
+                                        </div>
+                                    </label>
+                                </div>
+
+                                <div class="service-item">
+                                    <input type="checkbox" id="nail-trimming" name="services" value="nail-trimming" class="service-checkbox">
+                                    <label for="nail-trimming" class="service-label">
+                                        <div class="service-icon">💅</div>
+                                        <div class="service-info">
+                                            <h3>تقليم الأظافر</h3>
+                                            <p>تقليم أظافر وتلميع وتدليك الأرجل</p>
+                                            <span class="service-price">40 ريال</span>
+                                        </div>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="service-category">
+                            <h2>🎾 خدمات التدريب والأنشطة</h2>
+                            <div class="service-items">
+                                <div class="service-item">
+                                    <input type="checkbox" id="basic-training" name="services" value="basic-training" class="service-checkbox">
+                                    <label for="basic-training" class="service-label">
+                                        <div class="service-icon">🎓</div>
+                                        <div class="service-info">
+                                            <h3>تدريب أساسي</h3>
+                                            <p>تدريب على الأوامر الأساسية والسلوك الجيد</p>
+                                            <span class="service-price">200 ريال/جلسة</span>
+                                        </div>
+                                    </label>
+                                </div>
+
+                                <div class="service-item">
+                                    <input type="checkbox" id="advanced-training" name="services" value="advanced-training" class="service-checkbox">
+                                    <label for="advanced-training" class="service-label">
+                                        <div class="service-icon">🏆</div>
+                                        <div class="service-info">
+                                            <h3>تدريب متقدم</h3>
+                                            <p>تدريب على الحيل المتقدمة والطاعة الكاملة</p>
+                                            <span class="service-price">300 ريال/جلسة</span>
+                                        </div>
+                                    </label>
+                                </div>
+
+                                <div class="service-item">
+                                    <input type="checkbox" id="play-sessions" name="services" value="play-sessions" class="service-checkbox">
+                                    <label for="play-sessions" class="service-label">
+                                        <div class="service-icon">🎮</div>
+                                        <div class="service-info">
+                                            <h3>جلسات لعب</h3>
+                                            <p>جلسات لعب منظمة مع كلاب أخرى تحت إشراف</p>
+                                            <span class="service-price">50 ريال/جلسة</span>
+                                        </div>
+                                    </label>
+                                </div>
+
+                                <div class="service-item">
+                                    <input type="checkbox" id="agility-training" name="services" value="agility-training" class="service-checkbox">
+                                    <label for="agility-training" class="service-label">
+                                        <div class="service-icon">🏃</div>
+                                        <div class="service-info">
+                                            <h3>تدريب القفز والخفة</h3>
+                                            <p>تدريب على موانع القفز وتطوير اللياقة</p>
+                                            <span class="service-price">150 ريال/جلسة</span>
+                                        </div>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="service-category">
+                            <h2>🏥 خدمات صحية</h2>
+                            <div class="service-items">
+                                <div class="service-item">
+                                    <input type="checkbox" id="health-check" name="services" value="health-check" class="service-checkbox">
+                                    <label for="health-check" class="service-label">
+                                        <div class="service-icon">🩺</div>
+                                        <div class="service-info">
+                                            <h3>فحص صحي</h3>
+                                            <p>فحص شامل بواسطة طبيب بيطري متخصص</p>
+                                            <span class="service-price">100 ريال</span>
+                                        </div>
+                                    </label>
+                                </div>
+
+                                <div class="service-item">
+                                    <input type="checkbox" id="vaccination" name="services" value="vaccination" class="service-checkbox">
+                                    <label for="vaccination" class="service-label">
+                                        <div class="service-icon">💉</div>
+                                        <div class="service-info">
+                                            <h3>التطعيمات</h3>
+                                            <p>تطعيمات وقائية حسب جدول التطعيم الموصى به</p>
+                                            <span class="service-price">150 ريال</span>
+                                        </div>
+                                    </label>
+                                </div>
+
+                                <div class="service-item">
+                                    <input type="checkbox" id="parasite-control" name="services" value="parasite-control" class="service-checkbox">
+                                    <label for="parasite-control" class="service-label">
+                                        <div class="service-icon">🐛</div>
+                                        <div class="service-info">
+                                            <h3>مكافحة الطفيليات</h3>
+                                            <p>علاج وقائي ضد البراغيث والقراد والديدان</p>
+                                            <span class="service-price">80 ريال</span>
+                                        </div>
+                                    </label>
+                                </div>
+
+                                <div class="service-item">
+                                    <input type="checkbox" id="emergency-care" name="services" value="emergency-care" class="service-checkbox">
+                                    <label for="emergency-care" class="service-label">
+                                        <div class="service-icon">🚨</div>
+                                        <div class="service-info">
+                                            <h3>رعاية طارئة</h3>
+                                            <p>خدمات طبية طارئة على مدار الساعة</p>
+                                            <span class="service-price">300 ريال/زيارة</span>
+                                        </div>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="service-category">
+                            <h2>🚗 خدمات النقل</h2>
+                            <div class="service-items">
+                                <div class="service-item">
+                                    <input type="checkbox" id="airport-pickup" name="services" value="airport-pickup" class="service-checkbox">
+                                    <label for="airport-pickup" class="service-label">
+                                        <div class="service-icon">✈️</div>
+                                        <div class="service-info">
+                                            <h3>استقبال من المطار</h3>
+                                            <p>استقبال كلبك من المطار ونقله إلى الفندق</p>
+                                            <span class="service-price">200 ريال</span>
+                                        </div>
+                                    </label>
+                                </div>
+
+                                <div class="service-item">
+                                    <input type="checkbox" id="home-pickup" name="services" value="home-pickup" class="service-checkbox">
+                                    <label for="home-pickup" class="service-label">
+                                        <div class="service-icon">🏠</div>
+                                        <div class="service-info">
+                                            <h3>استقبال من المنزل</h3>
+                                            <p>استقبال كلبك من منزلك ونقله إلى الفندق</p>
+                                            <span class="service-price">100 ريال</span>
+                                        </div>
+                                    </label>
+                                </div>
+
+                                <div class="service-item">
+                                    <input type="checkbox" id="vet-transport" name="services" value="vet-transport" class="service-checkbox">
+                                    <label for="vet-transport" class="service-label">
+                                        <div class="service-icon">🏥</div>
+                                        <div class="service-info">
+                                            <h3>نقل للعيادة</h3>
+                                            <p>نقل كلبك للعيادة البيطرية والعودة</p>
+                                            <span class="service-price">150 ريال</span>
+                                        </div>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="booking-summary">
+                        <h3>ملخص الحجز</h3>
+                        <div id="selected-services" class="selected-services">
+                            <p>لم يتم اختيار أي خدمات بعد</p>
+                        </div>
+                        <div class="total-price">
+                            <span>الإجمالي:</span>
+                            <span id="total-amount">0 ريال</span>
+                        </div>
+                        <button type="submit" class="cta-button">تأكيد الحجز</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <section class="service-packages">
+            <div class="container">
+                <h2>باقات مميزة</h2>
+                <div class="packages-grid">
+                    <div class="package-card">
+                        <h3>باقة الأساسية</h3>
+                        <div class="package-price">300 ريال/ليلة</div>
+                        <ul>
+                            <li>غرفة قياسية</li>
+                            <li>وجبات طعام 3 مرات</li>
+                            <li>مشى يومي</li>
+                            <li>تنظيف أساسي</li>
+                        </ul>
+                        <button class="package-btn">اختر الباقة</button>
+                    </div>
+
+                    <div class="package-card featured">
+                        <h3>باقة المميزة</h3>
+                        <div class="package-price">500 ريال/ليلة</div>
+                        <ul>
+                            <li>غرفة فاخرة</li>
+                            <li>وجبات طعام متخصصة</li>
+                            <li>أنشطة متنوعة</li>
+                            <li>تجميل كامل</li>
+                            <li>فحص صحي</li>
+                        </ul>
+                        <button class="package-btn">اختر الباقة</button>
+                    </div>
+
+                    <div class="package-card">
+                        <h3>باقة VIP</h3>
+                        <div class="package-price">800 ريال/ليلة</div>
+                        <ul>
+                            <li>جناح VIP</li>
+                            <li>وجبات طعام فاخرة</li>
+                            <li>جميع الأنشطة</li>
+                            <li>عناية شخصية</li>
+                            <li>نقل من وإلى المنزل</li>
+                            <li>رعاية طبية كاملة</li>
+                        </ul>
+                        <button class="package-btn">اختر الباقة</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>فندق الكلاب الملكي</h3>
+                    <p>نقدم أفضل الرعاية لأصدقائك من الكلاب</p>
+                </div>
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="grooming.html">التنظيف والعناية</a></li>
+                        <li><a href="food.html">الطعام والتغذية</a></li>
+                        <li><a href="activities.html">الأنشطة</a></li>
+                        <li><a href="contact.html">تواصل معنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>معلومات التواصل</h3>
+                    <p>📞 966-50-123-4567</p>
+                    <p>📧 info@doghotel.com</p>
+                    <p>📍 الرياض، المملكة العربية السعودية</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 فندق الكلاب الملكي. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>معرض الصور - فندق الكلاب الملكي</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h2>🐕 فندق الكلاب الملكي</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">الرئيسية</a></li>
+                    <li><a href="grooming.html" class="nav-link">التنظيف والعناية</a></li>
+                    <li><a href="food.html" class="nav-link">الطعام والتغذية</a></li>
+                    <li><a href="activities.html" class="nav-link">الأنشطة</a></li>
+                    <li><a href="contact.html" class="nav-link">تواصل معنا</a></li>
+                    <li><a href="care-guide.html" class="nav-link">دليل العناية</a></li>
+                    <li><a href="gallery.html" class="nav-link active">معرض الصور</a></li>
+                    <li><a href="services.html" class="nav-link">الخدمات</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>معرض الصور</h1>
+                <p>استكشف مرافقنا وغرفنا الفاخرة المصممة لراحة كلابك</p>
+            </div>
+        </section>
+
+        <section class="gallery-section">
+            <div class="container">
+                <div class="gallery-categories">
+                    <button class="category-btn active" data-category="all">الكل</button>
+                    <button class="category-btn" data-category="rooms">الغرف</button>
+                    <button class="category-btn" data-category="facilities">المرافق</button>
+                    <button class="category-btn" data-category="play">مناطق اللعب</button>
+                    <button class="category-btn" data-category="grooming">التنظيف</button>
+                </div>
+
+                <div class="gallery-grid">
+                    <div class="gallery-item" data-category="rooms">
+                        <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=800&h=600&fit=crop" alt="غرفة فندقية فاخرة">
+                        <div class="gallery-overlay">
+                            <h3>غرفة تنفيذية</h3>
+                            <p>غرفة فاخرة بسرير مريح وتكييف هواء</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="rooms">
+                        <img src="https://images.unsplash.com/photo-1543466835-00a7907c9356?w=800&h=600&fit=crop" alt="غرفة مزدوجة">
+                        <div class="gallery-overlay">
+                            <h3>غرفة مزدوجة</h3>
+                            <p>مساحة واسعة لكلابين مع أسرّة منفصلة</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="rooms">
+                        <img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=800&h=600&fit=crop" alt="جناح VIP">
+                        <div class="gallery-overlay">
+                            <h3>جناح VIP</h3>
+                            <p>جناح فاخر مع منطقة لعب خاصة</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="facilities">
+                        <img src="https://images.unsplash.com/photo-1574101338727-d850e6de764c?w=800&h=600&fit=crop" alt="عيادة بيطرية">
+                        <div class="gallery-overlay">
+                            <h3>العيادة البيطرية</h3>
+                            <p>عيادة مجهزة بأحدث الأجهزة الطبية</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="facilities">
+                        <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=800&h=600&fit=crop" alt="منطقة استقبال">
+                        <div class="gallery-overlay">
+                            <h3>منطقة الاستقبال</h3>
+                            <p>استقبال دافئ وودي للكلاب وأصحابها</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="facilities">
+                        <img src="https://images.unsplash.com/photo-1583337134317-419a0b3d5dfc?w=800&h=600&fit=crop" alt="مطعم الكلاب">
+                        <div class="gallery-overlay">
+                            <h3>مطعم الكلاب</h3>
+                            <p>مطعم خاص بتقديم وجبات صحية ومتوازنة</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="play">
+                        <img src="https://images.unsplash.com/photo-1415369629372-d26f58d5d6b7?w=800&h=600&fit=crop" alt="حديقة اللعب">
+                        <div class="gallery-overlay">
+                            <h3>حديقة اللعب الخارجية</h3>
+                            <p>مساحة خضراء واسعة للعب والجري</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="play">
+                        <img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=800&h=600&fit=crop" alt="قاعة لعب داخلية">
+                        <div class="gallery-overlay">
+                            <h3>قاعة اللعب الداخلية</h3>
+                            <p>قاعة مجهزة بألعاب وتدريبات متنوعة</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="play">
+                        <img src="https://images.unsplash.com/photo-1543466835-00a7907c9356?w=800&h=600&fit=crop" alt="مساحة تدريب">
+                        <div class="gallery-overlay">
+                            <h3>منطقة التدريب</h3>
+                            <p>مساحة مخصصة للتدريب والتعليم</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="grooming">
+                        <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=800&h=600&fit=crop" alt="صالون تجميل">
+                        <div class="gallery-overlay">
+                            <h3>صالون التجميل</h3>
+                            <p>صالون مجهز لتنظيف وتجميل الكلاب</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="grooming">
+                        <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=800&h=600&fit=crop" alt="مركز استحمام">
+                        <div class="gallery-overlay">
+                            <h3>مركز الاستحمام</h3>
+                            <p>مرافق استحمام حديثة مع شامبو خاص</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="grooming">
+                        <img src="https://images.unsplash.com/photo-1543466835-00a7907c9356?w=800&h=600&fit=crop" alt="منطقة تجفيف">
+                        <div class="gallery-overlay">
+                            <h3>منطقة التجفيف</h3>
+                            <p>منطقة مجهزة لتجفيف وتصفيف الفراء</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="virtual-tour">
+            <div class="container">
+                <h2>جولة افتراضية</h2>
+                <p>استكشف فندقنا من خلال جولة افتراضية تفاعلية</p>
+                <div class="tour-placeholder">
+                    <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=1200&h=600&fit=crop" alt="جولة افتراضية">
+                    <div class="tour-overlay">
+                        <h3>جولة افتراضية قريباً</h3>
+                        <p>ستتمكن قريباً من استكشاف فندقنا بالكامل بشكل افتراضي</p>
+                        <button class="cta-button">احصل على إشعار عند الإطلاق</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonials">
+            <div class="container">
+                <h2>تجارب عملائنا</h2>
+                <div class="testimonial-slider">
+                    <div class="testimonial-slide">
+                        <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=100&h=100&fit=crop&crop=face" alt="عميل سعيد">
+                        <p>"المرافق نظيفة جداً والغرف مريحة. كلبي كان يشعر وكأنه في المنزل!"</p>
+                        <h4>- سارة أحمد</h4>
+                    </div>
+                    <div class="testimonial-slide">
+                        <img src="https://images.unsplash.com/photo-1543466835-00a7907c9356?w=100&h=100&fit=crop&crop=face" alt="عميل سعيد">
+                        <p>"صور الموقع تعكس الواقع تماماً. الفندق أجمل مما توقعت!"</p>
+                        <h4>- محمد علي</h4>
+                    </div>
+                    <div class="testimonial-slide">
+                        <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=100&h=100&fit=crop&crop=face" alt="عميل سعيد">
+                        <p>"مناطق اللعب واسعة وآمنة. كلبي استمتع بوقته هناك جداً!"</p>
+                        <h4>- فاطمة خالد</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>فندق الكلاب الملكي</h3>
+                    <p>نقدم أفضل الرعاية لأصدقائك من الكلاب</p>
+                </div>
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="grooming.html">التنظيف والعناية</a></li>
+                        <li><a href="food.html">الطعام والتغذية</a></li>
+                        <li><a href="activities.html">الأنشطة</a></li>
+                        <li><a href="contact.html">تواصل معنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>معلومات التواصل</h3>
+                    <p>📞 966-50-123-4567</p>
+                    <p>📧 info@doghotel.com</p>
+                    <p>📍 الرياض، المملكة العربية السعودية</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 فندق الكلاب الملكي. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
